@@ -15,9 +15,9 @@ Download: https://github.com/leiizko/cod4_new_experience
 
 
 
-# Bot warfare
+# Bot warfare v2.1.0
 ### Installation
-Download: https://github.com/ineedbots/cod4x_bot_warfare
+Download: https://github.com/ineedbots/iw3_bot_warfare/releases/tag/v2.1.0  
 
 ### Controls
 [G+4] -> open menu, close windows  

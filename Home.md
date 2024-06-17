@@ -1,1 +1,1 @@
-Welcome to the cod4-editing wiki!
+# There's a menu on the right! ---------------------------------->

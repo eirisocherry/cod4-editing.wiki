@@ -9,6 +9,9 @@ https://github.com/promod/CoD4-Mod-Tools
 ### Mod combiner (allows to combine 2 compiled mods)
 https://cfgfactory.com/downloads/show/5ab3dc608541f
 
+### AutoMakeMod by Rikki  
+https://t.me/ancient_storage/86  
+
 # Editing Mod by kruumy
 Singleplayer bots, aimbot and more (iw3xo only)
 Download: https://github.com/kruumy/cod4-editing-mod

@@ -1,6 +1,6 @@
 * [Download](https://github.com/eirisocherry/cod4-editing/wiki/Download)
 * [Fake demo](https://github.com/eirisocherry/cod4-editing/wiki/Fake-demo)
-* [Demo tools](https://github.com/eirisocherry/cod4-editing/wiki/Demo-tools)
 * [IW3XO](https://github.com/eirisocherry/cod4-editing/wiki/iw3xo)
+* [Demo tools](https://github.com/eirisocherry/cod4-editing/wiki/Demo-tools)
 * [Mods](https://github.com/eirisocherry/cod4-editing/wiki/Mods)
 * [Dvars](https://github.com/eirisocherry/cod4-editing/wiki/dvars)

@@ -1,3 +1,4 @@
+### Guide
 All console commands: https://www.gamerconfig.eu/commands/call-of-duty-4-modern-warfare/  
 Scripting tutorial: https://www.se7ensins.com/forums/threads/cod4-ultimate-cfg-tutorial.961097/  
 
@@ -7,6 +8,8 @@ ex: `seta local "connect 127.0.0.1"`     //will create the variable "local" with
 to execute the variable: `vstr <variable_name>`  
 ex: `vstr local`   //will activate the variable local i.e. will activate "connect 127.0.0.1" command  
 
+
+### Maps
 ```
 mp_convoy (Ambush)
 mp_backlot (Backlot)

@@ -1,6 +1,6 @@
 ### IW3XO v3483
 - Better mod support  
-- Properly support 21:9 aspect ratio  
+- Properly supports 21:9 aspect ratio  
 https://github.com/xoxor4d/iw3xo-dev/releases/tag/3483
 
 ### Old mvm launcher with fixed mvm_cam_export

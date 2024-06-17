@@ -26,3 +26,12 @@ Download: https://github.com/ineedbots/cod4x_bot_warfare
 
 ![image](https://github.com/eirisocherry/cod4-editing/assets/115040224/a20d5839-ee5d-44d5-a4ec-4968b7d10973)  
 
+# Unlock all by Anomaly (discord: `__anomaly__`)  
+### Installation
+Download: https://t.me/ancient_storage/84  
+Move the demos to `<cod4>\Mods\<mod_name>\demos\`  
+
+### Usage
+Simply open these demos, and all the weapons, camos and perks will be unlocked:  
+`\demo unlock_all_demo_incl_challenges`  
+`\demo unlock_all_demo_excl_challenges`  
